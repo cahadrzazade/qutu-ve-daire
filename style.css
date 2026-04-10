@@ -1,0 +1,57 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    background-color:turquoise;
+}
+
+.container {
+    position: relative;
+    width: 300px;
+    height: 300px;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    position: absolute;
+}
+
+.box1 {
+    top: 0px;
+    left: 0;
+    background-color: red;
+}
+
+.box2 {
+    top: 0;
+    right: 0;
+    background-color: blue;
+}
+
+.box3 {
+    bottom: 0;
+    left: 0;
+    background-color: green;
+}
+
+.box4 {
+    bottom: 0;
+    right: 0;
+    background-color: orange;
+}
+
+
+.circle {
+    width: 120px;
+    height: 120px;
+    background-color: purple;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
